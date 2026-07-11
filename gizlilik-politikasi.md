@@ -46,4 +46,4 @@ Bu politika zaman zaman güncellenebilir. Önemli değişikliklerde uygulama iç
 
 ## 7. İletişim
 
-Sorularınız için: [buraya destek e-posta adresini ekle]
+Sorularınız için: [brkltprmk@gmail.com]
